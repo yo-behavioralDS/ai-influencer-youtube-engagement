@@ -8,7 +8,7 @@ The aim of this project is to understand how people engage with AI-generated inf
 ## Research Question:
 **Do Youtube videos featuring AI-generated influencers get different engagement, in terms of views, likes, comments, and replies, from comparable videos by human creators?**
 
-##Why it matters
+## Why it matters
 Engagement with AI influencers is interesting from a behavioral point of view, particularly in the beauty niche; AI is a relatively new technology that is rapidly transforming the media and it's important to understand how people view and engage with AI influencers in comparison to human influencers
 
 ## Data
